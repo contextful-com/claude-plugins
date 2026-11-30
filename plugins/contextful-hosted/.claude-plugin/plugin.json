@@ -1,0 +1,14 @@
+{
+  "name": "contextful-hosted",
+  "displayName": "Contextful",
+  "version": "0.32.1",
+  "description": "Your team's Contextful knowledge in Claude: the Relevance Model and cited committed source of the projects you allow. Read-only.",
+  "author": { "name": "Contextful Inc.", "url": "https://contextful.com" },
+  "homepage": "https://contextful.com",
+  "license": "Apache-2.0",
+  "keywords": ["context", "codebase", "knowledge", "relevance-model"],
+  "icon": "./logo.png",
+  "supportUrl": "https://contextful.com/support",
+  "privacyPolicyUrl": "https://contextful.com/privacy",
+  "termsOfServiceUrl": "https://contextful.com/terms"
+}

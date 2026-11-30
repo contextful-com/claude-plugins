@@ -1,0 +1,12 @@
+{
+  "name": "contextful",
+  "description": "Contextful for Claude Code: the hosted plugin, for people who install from this marketplace instead of the claude.ai directory.",
+  "owner": { "name": "Contextful Inc.", "url": "https://contextful.com" },
+  "plugins": [
+    {
+      "name": "contextful-hosted",
+      "source": "./plugins/contextful-hosted",
+      "description": "Your team's Contextful knowledge in Claude Code: the Relevance Model and cited committed source of the projects you allow. Read-only."
+    }
+  ]
+}
